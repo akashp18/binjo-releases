@@ -7,10 +7,7 @@
 **Your IPTV, the way a streaming app should feel.**<br>
 On the TV, on a tablet, on your phone.
 
-[![Newest version](https://img.shields.io/github/v/release/akashp18/binjo-releases?label=version&color=6d5df6)](https://github.com/akashp18/binjo-releases/releases/latest)
-![Android 8 or later](https://img.shields.io/badge/Android-8_or_later-22b8f0)
-![About 1.3 MB](https://img.shields.io/badge/size-1.3_MB-0ea5e9)
-![No ads](https://img.shields.io/badge/ads-none-1e293b)
+Android 8 or later &nbsp;·&nbsp; about 1.3 MB &nbsp;·&nbsp; no ads
 
 ### [⬇&nbsp; Download Binjo](https://github.com/akashp18/binjo-releases/releases/latest/download/Binjo.apk)
 
